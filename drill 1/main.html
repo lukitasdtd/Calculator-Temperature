@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>    
+        <meta charset="UTF-8">
+        <title>Conversión de Temperaturas
+        </title>
+        <link rel="stylesheet" href="model.css">
+    <style>
+
+    </style>
+
+</head>
+
+<body>
+<h1>Conversión de Temperaturas</h1>
+<div class="resultado" id ="k"> 
+    <h2>Grados Kelvin: </h2>
+    <output id="clk"></output>
+</div>
+<div class="resultado" id="f">
+    <h2> Grados Fahrenheit:</h2>
+    <output id="clf"></output>
+</div>
+    <script> src="index.js"
+                let i =prompt('Ingresa la temperatura a medir:')
+        if (isNaN(i)==true){
+        while (isNaN(i)==true){
+            i =prompt('Reingresa la temperatura a medir:')
+        }} 
+        
+        let f = ((parseFloat(i)*9)/5)+32;
+        let k = (parseFloat(i)+273.15) 
+document.getElementById("clk").innerHTML = k;
+document.getElementById("clf").innerHTML  = f ;
+    </script>
+</body></html>
